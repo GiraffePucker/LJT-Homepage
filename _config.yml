@@ -41,7 +41,6 @@ analytics:
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - ".sass-cache"
   - ".jekyll-cache"
@@ -55,6 +54,8 @@ exclude:
   - package.json
   - Dockerfile
   - docker-compose.yaml
+  - files
+  - talkmap
   - talkmap.ipynb
   - talkmap.py
   - talkmap_out.ipynb
